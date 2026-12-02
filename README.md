@@ -13,6 +13,7 @@
 | 日付 | ツール | 使用技術 | 解決した課題 |
 |---|---|---|---|
 | 2026-12-02 | [Excel帳票PDF一括変換・結合ツール](https://github.com/ao-ichijyo92/excel-to-pdf-merger) | Python, openpyxl, ReportLab, pypdf | Excel不要で全シートをPDF化し、しおり付きの1冊に結合 |
+| 2026-12-02 | [GAS版 請求書PDF自動発行ツール](https://github.com/ao-ichijyo92/gas-invoice-pdf-generator) | Google Apps Script | 請求データからPDFを一括作成、Gmail下書きまで自動化。二重発行防止つき |
 | 2026-12-02 | [ファイル自動仕分け・リネームツール](https://github.com/ao-ichijyo92/file-organizer-gui) | Python, Tkinter, unittest | 種類・キーワード別の仕分け、重複検出、プレビューと復元に対応（削除・上書きなし） |
 | 2026-12-02 | [日次売上レポート自動作成ツール](https://github.com/ao-ichijyo92/sales-report-automation) | Python, pandas, openpyxl, matplotlib | 売上CSVからグラフ入りExcelとA4・1枚のPDFレポートを自動作成 |
 | 2026-12-02 | [GAS版 複数シート一括結合ツール](https://github.com/ao-ichijyo92/gas-sheet-merger) | Google Apps Script, スプレッドシート | 支店別・月別などバラバラなシートを見出し名で突き合わせ、列順の違い・列不足・表記ゆれを吸収して1クリックで集約 |
